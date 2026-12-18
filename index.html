@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trương Huỳnh Thúy An — AI Engineer</title>
+<meta name="description" content="AI Engineer: LLM/RAG, OCR, xử lý dữ liệu và điều phối dự án. Đưa sản phẩm AI từ phân tích yêu cầu đến vận hành chính thức.">
+<meta property="og:title" content="Trương Huỳnh Thúy An — AI Engineer">
+<meta property="og:description" content="LLM/RAG · OCR · Full-stack · Điều phối dự án AI cho nhóm 16 người.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307101f'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%237cf2d4'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070b14; --bg2:#0b1220; --card:rgba(255,255,255,.035); --line:rgba(255,255,255,.09);
+  --txt:#e8edf6; --mut:#8b97ad; --a:#7cf2d4; --b:#7aa7ff; --c:#c28bff;
+  --grad:linear-gradient(120deg,var(--a),var(--b) 55%,var(--c));
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-2;
+  background:radial-gradient(900px 500px at 85% -10%,rgba(122,167,255,.16),transparent 60%),
+             radial-gradient(700px 500px at 0% 20%,rgba(124,242,212,.10),transparent 60%),
+             radial-gradient(800px 600px at 50% 110%,rgba(194,139,255,.12),transparent 60%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;opacity:.5;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 70%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono{font-family:'JetBrains Mono',monospace}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,11,20,.6);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#06101c;font-style:normal;font-weight:800;font-size:15px}
+.links{display:flex;gap:26px;font-size:14px;color:var(--mut)}
+.links a:hover{color:var(--txt)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14.5px;border:1px solid var(--line);background:var(--card);transition:.25s}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.25)}
+.btn.pri{background:var(--grad);color:#06101c;border:none;box-shadow:0 10px 30px -8px rgba(122,167,255,.6)}
+.btn.pri:hover{box-shadow:0 14px 40px -6px rgba(124,242,212,.55)}
+.nav-cta{padding:9px 18px;font-size:13.5px}
+
+/* HERO */
+.hero{padding:170px 0 90px;position:relative}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;color:var(--mut)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 rgba(124,242,212,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(124,242,212,0)}100%{box-shadow:0 0 0 0 rgba(124,242,212,0)}}
+h1{font-size:clamp(40px,7vw,84px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:26px 0 22px}
+.role{font-size:clamp(18px,2.4vw,26px);color:var(--mut);font-weight:400;min-height:1.6em}
+.role b{color:var(--txt);font-weight:600}
+.cursor{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{max-width:680px;margin:26px 0 38px;color:#b4bfd2;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.stat{padding:26px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 120px at 0 0,rgba(124,242,212,.12),transparent);opacity:0;transition:.4s}
+.stat:hover::before{opacity:1}
+.stat .n{font-size:clamp(34px,4.5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.stat .l{margin-top:10px;font-size:13.5px;color:var(--mut)}
+
+/* SECTIONS */
+section{padding:96px 0;position:relative}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--a);font-family:'JetBrains Mono',monospace;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";height:1px;width:60px;background:var(--a);opacity:.5}
+h2{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.03em;line-height:1.12;font-weight:800;margin-bottom:18px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:48px}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
+.about p{color:#b4bfd2;font-size:17px;margin-bottom:16px}
+.about p strong{color:var(--txt);font-weight:600}
+.pillars{display:grid;gap:14px}
+.pillar{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card);display:flex;gap:16px;align-items:flex-start;transition:.3s}
+.pillar:hover{transform:translateX(6px);border-color:rgba(124,242,212,.4)}
+.pillar .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,rgba(124,242,212,.18),rgba(122,167,255,.18))}
+.pillar h4{font-size:15.5px;margin-bottom:2px}
+.pillar span{font-size:13.5px;color:var(--mut)}
+
+/* TIMELINE */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--a),var(--b),transparent)}
+.job{position:relative;margin-bottom:36px;padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);transition:.3s}
+.job:hover{border-color:rgba(122,167,255,.4);transform:translateY(-3px)}
+.job::before{content:"";position:absolute;left:-34px;top:36px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--a);box-shadow:0 0 18px rgba(124,242,212,.6)}
+.job.old::before{border-color:var(--b);box-shadow:0 0 18px rgba(122,167,255,.5)}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-bottom:6px}
+.jh h3{font-size:22px;letter-spacing:-.02em}
+.date{font-size:13px;color:var(--a);font-family:'JetBrains Mono',monospace;padding:4px 12px;border:1px solid rgba(124,242,212,.3);border-radius:999px;align-self:flex-start}
+.co{color:var(--mut);font-weight:500;margin-bottom:16px}
+.job ul{list-style:none;display:grid;gap:11px}
+.job li{position:relative;padding-left:22px;color:#b4bfd2;font-size:15.5px}
+.job li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:2px;background:var(--grad)}
+.job li b{color:var(--txt);font-weight:600}
+
+/* PROJECTS */
+.featured{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);position:relative;overflow:hidden;display:flex;flex-direction:column;transition:.35s}
+.proj::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at var(--mx,50%) var(--my,0%),rgba(122,167,255,.14),transparent 70%);opacity:0;transition:.3s;pointer-events:none}
+.proj:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.22)}
+.proj:hover::after{opacity:1}
+.proj.hero-p{grid-column:1/-1;background:linear-gradient(135deg,rgba(124,242,212,.07),rgba(122,167,255,.06) 50%,rgba(194,139,255,.07));border-color:rgba(124,242,212,.25)}
+.tag{display:inline-block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;padding:4px 11px;border-radius:999px;margin-bottom:16px;align-self:flex-start}
+.tag.live{background:rgba(124,242,212,.12);color:var(--a);border:1px solid rgba(124,242,212,.35)}
+.tag.lead{background:rgba(194,139,255,.12);color:var(--c);border:1px solid rgba(194,139,255,.35);margin:0 0 16px;max-width:none;font-size:11.5px;padding:4px 11px}
+.tag.dev{background:rgba(122,167,255,.12);color:var(--b);border:1px solid rgba(122,167,255,.35)}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.proj h3{font-size:22px;letter-spacing:-.02em;margin-bottom:10px}
+.proj p{color:#b4bfd2;font-size:15px;margin-bottom:14px}
+.proj ul{list-style:none;display:grid;gap:8px;margin-bottom:18px}
+.proj li{font-size:14.5px;color:#b4bfd2;padding-left:18px;position:relative}
+.proj li::before{content:"▹";position:absolute;left:0;color:var(--a)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 22px}
+.m{padding:14px 16px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--line)}
+.m b{display:block;font-size:22px;letter-spacing:-.02em}
+.m span{font-size:12.5px;color:var(--mut)}
+.stack{margin-top:auto;display:flex;flex-wrap:wrap;gap:7px}
+.stack span{font-size:12px;font-family:'JetBrains Mono',monospace;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#aab6cc}
+.h3s{margin:64px 0 22px;font-size:20px;display:flex;align-items:center;gap:14px}
+.h3s::after{content:"";flex:1;height:1px;background:var(--line)}
+.others{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.o{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:.3s}
+.o:hover{border-color:rgba(194,139,255,.4);transform:translateY(-3px)}
+.o h4{font-size:16px;margin-bottom:8px;letter-spacing:-.01em}
+.o p{font-size:14px;color:var(--mut)}
+
+/* SKILLS */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.sk{padding:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.sk.wide{grid-column:1/-1}
+.sk h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;color:var(--b);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.045);border:1px solid var(--line);transition:.25s;cursor:default}
+.chips span:hover{background:rgba(124,242,212,.12);border-color:rgba(124,242,212,.45);transform:translateY(-2px)}
+.sk p{font-size:14.5px;color:#b4bfd2}
+
+/* EDU + CONTACT */
+.edu{padding:32px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.edu h3{font-size:21px;margin-bottom:4px}
+.edu p{color:var(--mut)}
+.gpa{text-align:right}
+.gpa b{font-size:42px;letter-spacing:-.03em;display:block;line-height:1}
+.gpa span{font-size:13px;color:var(--mut)}
+.contact{text-align:center;padding:70px 30px;border:1px solid rgba(124,242,212,.25);border-radius:32px;background:linear-gradient(135deg,rgba(124,242,212,.08),rgba(122,167,255,.07),rgba(194,139,255,.09));position:relative;overflow:hidden}
+.contact h2{margin-bottom:14px}
+.contact p{color:#b4bfd2;max-width:540px;margin:0 auto 32px}
+.cinfo{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:100}
+
+@media(max-width:900px){
+  .links{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about,.featured,.skills{grid-template-columns:1fr}
+  .others{grid-template-columns:1fr 1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .hero{padding-top:130px}
+}
+@media(max-width:560px){.others{grid-template-columns:1fr}.gpa{text-align:left}.job,.proj{padding:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{body::before,body::after,nav,.progress{display:none}.rv{opacity:1;transform:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="progress" id="bar"></div>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><i>A</i> Thúy An</a>
+    <div class="links">
+      <a href="#about">Giới thiệu</a><a href="#exp">Kinh nghiệm</a><a href="#projects">Dự án</a><a href="#skills">Kỹ năng</a><a href="#contact">Liên hệ</a>
+    </div>
+    <a href="#contact" class="btn pri nav-cta">Liên hệ</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="badge rv"><span class="dot"></span> Sẵn sàng cho cơ hội mới · TP. Hồ Chí Minh</div>
+    <h1 class="rv">Trương Huỳnh<br><span class="grad">Thúy An</span></h1>
+    <div class="role rv"><b>AI Engineer</b> · <span id="typed"></span><span class="cursor"></span></div>
+    <p class="lead rv">Đưa sản phẩm AI và hệ thống web doanh nghiệp từ <strong>phân tích yêu cầu đến vận hành chính thức</strong>. Mạnh về Python, LLM/RAG, OCR và xử lý dữ liệu; đồng thời điều phối nhóm 16 người để biến bài toán vận hành thành giải pháp kỹ thuật.</p>
+    <div class="cta rv">
+      <a href="#projects" class="btn pri">Xem dự án →</a>
+      <a href="mailto:antruong2477@gmail.com" class="btn">✉ antruong2477@gmail.com</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat rv"><div class="n grad"><span data-count="30">0</span></div><div class="l">dự án AI trong danh mục</div></div>
+      <div class="stat rv"><div class="n grad"><span data-count="12">0</span></div><div class="l">sản phẩm đã go-live</div></div>
+      <div class="stat rv"><div class="n grad">~<span data-count="30">0</span></div><div class="l">ngày công tiết kiệm / tháng</div></div>
+      <div class="stat rv"><div class="n grad"><span data-count="16">0</span></div><div class="l">nhân sự điều phối (Dev · AI · QC)</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow rv">01 · Giới thiệu</div>
+    <h2 class="rv">Kỹ sư AI hiểu cả <span class="grad">code lẫn vận hành</span></h2>
+    <div class="about">
+      <div class="rv">
+        <p>Tôi là AI Engineer có kinh nghiệm thực tế đưa sản phẩm AI vào <strong>vận hành chính thức</strong> trong môi trường doanh nghiệp, làm việc trực tiếp với Nhân sự, Marketing, Kinh doanh, Pháp chế, An toàn thông tin và Ban Lãnh đạo.</p>
+        <p>Thế mạnh của tôi là <strong>Python, LLM/RAG, OCR và xử lý dữ liệu</strong>, cùng khả năng làm trọn vòng đời: BRD/SOW, kiến trúc, lập trình full-stack, kiểm thử, CI/CD, demo, UAT và nghiệm thu.</p>
+        <p>Nền tảng nghiên cứu Deep Learning vững: từng tự thiết kế mô hình lai <strong>Swin Transformer + ResNet50</strong>. Tốt nghiệp Cử nhân Khoa học Máy tính loại Giỏi, GPA 8,32/10.</p>
+      </div>
+      <div class="pillars rv">
+        <div class="pillar"><div class="ic">🧠</div><div><h4>LLM · RAG · OCR</h4><span>Tìm kiếm lai, phân quyền theo tài liệu, trích dẫn kiểm chứng</span></div></div>
+        <div class="pillar"><div class="ic">⚙️</div><div><h4>Full-stack &amp; DevOps</h4><span>NestJS, FastAPI, Next.js, PostgreSQL, Docker, GitLab CI/CD</span></div></div>
+        <div class="pillar"><div class="ic">🛡️</div><div><h4>Bảo mật &amp; tuân thủ dữ liệu</h4><span>Phân quyền, kiểm soát dữ liệu ra ngoài, audit log</span></div></div>
+        <div class="pillar"><div class="ic">🧭</div><div><h4>Điều phối dự án</h4><span>Tiến độ, nguồn lực AI, nhà cung cấp, báo cáo chi phí</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="exp">
+  <div class="wrap">
+    <div class="eyebrow rv">02 · Kinh nghiệm</div>
+    <h2 class="rv">Hành trình <span class="grad">nghề nghiệp</span></h2>
+    <p class="sub rv">Từ thực tập AI Engineer đến vai trò vừa làm kỹ thuật vừa điều phối danh mục dự án AI toàn tập đoàn.</p>
+    <div class="tl">
+      <div class="job rv">
+        <div class="jh"><h3>AI Engineer <span style="color:var(--mut);font-weight:500;font-size:16px">(kiêm điều phối dự án)</span></h3><span class="date">04/2026 – nay</span></div>
+        <div class="co">CT Group</div>
+        <ul>
+          <li>Xây dựng và đưa vào vận hành các giải pháp AI cho khối Nhân sự, Marketing, Kinh doanh và Vận hành; góp phần vào danh mục <b>30 dự án AI, 12 sản phẩm đã go-live</b>, tiết kiệm khoảng <b>30 ngày công/tháng</b>.</li>
+          <li>Điều phối <b>nhóm 16 nhân sự</b> (Dev, AI Engineer, QC) xuyên suốt vòng đời: phân tích yêu cầu, BRD/SOW, lập kế hoạch, kiểm soát tiến độ, demo, UAT và nghiệm thu.</li>
+          <li>Quản lý nguồn lực AI: theo dõi chi phí, lập kế hoạch tháng, đề xuất cấp tài khoản và hạn mức API, quản lý nhà cung cấp và API key theo từng môi trường.</li>
+          <li>Phối hợp Pháp chế và An toàn thông tin để sản phẩm AI tuân thủ quản trị dữ liệu: <b>phân quyền truy cập, kiểm soát dữ liệu gửi ra dịch vụ bên ngoài, audit log</b>.</li>
+          <li>Số hóa quy trình Chăm sóc khách hàng bằng luồng tự động hợp nhất dữ liệu, phát hiện trùng lặp và dashboard KPI tự cập nhật (Power Automate, Office Scripts, SharePoint).</li>
+        </ul>
+      </div>
+      <div class="job old rv">
+        <div class="jh"><h3>Thực tập sinh AI Engineer</h3><span class="date">09/2025 – 11/2025</span></div>
+        <div class="co">AIPOWER</div>
+        <ul>
+          <li>Xây dựng backend dùng <b>OCR và thị giác máy tính</b> để đối chiếu dữ liệu PDF/Excel và đánh dấu vùng sai lệch.</li>
+        </ul>
+        <div class="stack" style="margin-top:16px"><span>Python</span><span>FastAPI</span><span>Pandas</span><span>PyMuPDF</span><span>OpenCV</span><span>OCR</span><span>MongoDB</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow rv">03 · Dự án</div>
+    <h2 class="rv">Dự án <span class="grad">tiêu biểu</span></h2>
+    <p class="sub rv">Các sản phẩm tôi trực tiếp xây dựng và dẫn dắt, từ hệ thống CRM quy mô triệu hồ sơ đến chatbot RAG cho tài liệu mật.</p>
+
+    <div class="featured">
+      <article class="proj hero-p rv">
+        <div class="tags"><span class="tag lead">Dẫn dắt dự án</span><span class="tag dev">Full-stack</span></div>
+        <h3>Áo Trời — Hệ thống CRM quản lý quan hệ khách hàng toàn tập đoàn</h3>
+        <p>Làm trọn quy trình: BRD/SOW, kiến trúc, lập trình full-stack, kiểm thử và triển khai qua CI/CD. Thiết kế cho quy mô từ 1 triệu hồ sơ khách hàng.</p>
+        <div class="metrics">
+          <div class="m"><b class="grad">1 triệu+</b><span>hồ sơ – quy mô thiết kế</span></div>
+          <div class="m"><b class="grad">~12 ms</b><span>tải trang</span></div>
+          <div class="m"><b class="grad">6,8 giây</b><span>nhập 100.000 dòng</span></div>
+          <div class="m"><b class="grad">92</b><span>bài kiểm thử tự động – đều đạt</span></div>
+        </div>
+        <ul>
+          <li>Phân quyền tới từng dòng dữ liệu (Row-Level Security), chia sẻ hồ sơ 4 mức quyền, nhập file Excel lớn có xử lý trùng.</li>
+          <li>Tích hợp AI: OCR danh thiếp, tự theo dõi tin tức để phát hiện thay đổi chức danh khách hàng.</li>
+          <li>Đăng nhập 2 lớp, lịch âm/dương, dashboard.</li>
+        </ul>
+        <div class="stack"><span>PostgreSQL RLS</span><span>NestJS</span><span>Next.js</span><span>Redis/BullMQ</span><span>Docker</span><span>GitLab CI/CD</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag live">Đang vận hành</span></div>
+        <h3>Hệ thống AI đánh giá nhân sự</h3>
+        <p>Hồ sơ PDF → OCR → giao diện chỉnh sửa nội dung → AI chấm điểm → xuất báo cáo PDF. Dùng cho đánh giá thử việc, tái ký hợp đồng và định kỳ.</p>
+        <ul><li>Tham gia phát triển công cụ AI sàng lọc CV ứng viên.</li></ul>
+        <div class="stack"><span>Python</span><span>Frappe</span><span>Vue</span><span>OpenAI API</span><span>PyMuPDF</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag dev">RAG · Bảo mật</span></div>
+        <h3>Chatbot RAG cho tài liệu mật, có phân quyền</h3>
+        <p>Chỉ trả lời từ tài liệu người hỏi được phép đọc, có trích dẫn đã kiểm chứng, hỏi đáp song ngữ Việt/Anh.</p>
+        <ul><li>Chống prompt injection, có audit log.</li><li><b style="color:var(--txt)">89 bài kiểm thử, không rò rỉ dữ liệu.</b></li></ul>
+        <div class="stack"><span>Python</span><span>FastAPI</span><span>Embeddings</span><span>SharePoint / Entra ID</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag live">Đang vận hành</span></div>
+        <h3>Trợ lý AI cho trang tin nội bộ</h3>
+        <p>Chatbot tìm kiếm lai BM25 + vector (RRF), trả lời dạng streaming, tóm tắt bài bằng AI và đọc bài thành audio (TTS) 2 chế độ.</p>
+        <div class="stack"><span>Django</span><span>React</span><span>OpenAI</span><span>edge-tts</span><span>Docker</span><span>Nginx</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag lead">Phân tích &amp; thiết kế</span></div>
+        <h3>Nền tảng OCR số hóa hồ sơ lưu trữ</h3>
+        <p>Khảo sát nghiệp vụ, viết BRD, thiết kế luồng scan → OCR → đối soát → đóng gói; thiết kế kiến trúc backend và giao diện quản lý.</p>
+        <div class="stack"><span>FastAPI</span><span>PostgreSQL</span><span>Celery</span><span>Redis</span><span>MinIO</span><span>OpenCV</span><span>Vue 3</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag dev">Dự án cá nhân</span></div>
+        <h3>Công cụ phiên dịch giọng nói thời gian thực</h3>
+        <p>Giọng nói → văn bản (STT) → LLM dịch dạng streaming → đọc lại bằng giọng nói (TTS), truyền qua WebSocket.</p>
+        <div class="stack"><span>FastAPI</span><span>WebSocket</span><span>OpenAI / Gemini</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag dev">Dự án cá nhân · đang phát triển</span></div>
+        <h3>Công cụ OCR đa năng</h3>
+        <p>Công cụ OCR đa dụng, có nhận dạng chữ viết tay tiếng Việt.</p>
+        <div class="stack"><span>Python</span><span>OpenCV</span><span>Tesseract</span><span>VietOCR</span><span>PyMuPDF</span><span>FastAPI</span></div>
+      </article>
+
+      <article class="proj rv">
+        <div class="tags"><span class="tag dev">Nghiên cứu · UIT, ĐHQG-HCM</span></div>
+        <h3>Nhận diện cảm xúc khuôn mặt bằng Deep Learning</h3>
+        <p>Đồ án môn Nhận dạng (03–05/2025). Thiết kế mô hình lai <b style="color:var(--txt)">Swin Transformer + ResNet50</b>, đạt độ chính xác <b style="color:var(--txt)">71,73%</b> trên bộ dữ liệu FER2013.</p>
+        <div class="stack"><span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>OpenCV</span></div>
+      </article>
+    </div>
+
+    <div class="h3s rv">Dự án khác đã tham gia / điều phối</div>
+    <div class="others">
+      <div class="o rv"><h4>Nền tảng bán hàng bất động sản</h4><p>CRM web, app bán hàng và bộ công cụ bán hàng số (eSaleKit); phân tích nghiệp vụ, rà soát chức năng, điều phối Dev và QC.</p></div>
+      <div class="o rv"><h4>Hệ thống thương mại điện tử UAV</h4><p>Website bán hàng, trang quản trị và eSaleKit; điều phối demo, UAT, nghiệm thu.</p></div>
+      <div class="o rv"><h4>AI lập biên bản họp</h4><p>Ghi âm thành văn bản (STT), tự trích xuất công việc; điều phối cải tiến theo phản hồi người dùng.</p></div>
+      <div class="o rv"><h4>AI đánh giá tờ trình <span style="color:var(--a);font-size:12px">· đang vận hành</span></h4><p>Rà soát và chấm điểm tờ trình theo tiêu chí nghiệp vụ trước khi lãnh đạo phê duyệt.</p></div>
+      <div class="o rv"><h4>Nền tảng quản lý AI Agent tập trung</h4><p>Vận hành 7 AI Agent nội bộ.</p></div>
+      <div class="o rv"><h4>Nghiên cứu AI Live Avatar</h4><p>Đánh giá, so sánh các nền tảng và lập báo cáo đề xuất cho Ban Lãnh đạo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow rv">04 · Kỹ năng</div>
+    <h2 class="rv">Bộ kỹ năng <span class="grad">toàn diện</span></h2>
+    <p class="sub rv">Từ mô hình AI, backend, frontend, DevOps đến phân tích nghiệp vụ và quản lý.</p>
+    <div class="skills">
+      <div class="sk wide rv"><h4>AI / LLM</h4><div class="chips"><span>RAG</span><span>Embeddings</span><span>Hybrid search (BM25 + vector)</span><span>pgvector</span><span>Qdrant</span><span>OCR</span><span>STT / TTS</span><span>Prompt Engineering</span><span>OpenAI / Gemini API</span><span>LangChain</span><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span></div></div>
+      <div class="sk rv"><h4>Backend &amp; Dữ liệu</h4><div class="chips"><span>Python</span><span>FastAPI</span><span>Django</span><span>Frappe</span><span>TypeScript</span><span>NestJS</span><span>PostgreSQL · RLS</span><span>Redis</span><span>Celery / BullMQ</span><span>MongoDB</span><span>REST API</span><span>WebSocket / SSE</span><span>Pandas</span></div></div>
+      <div class="sk rv"><h4>Frontend</h4><div class="chips"><span>Next.js</span><span>React</span><span>Vue 3</span><span>TailwindCSS</span></div>
+        <h4 style="margin-top:26px">DevOps</h4><div class="chips"><span>Docker</span><span>Docker Compose</span><span>Nginx</span><span>GitLab CI/CD</span><span>Git</span><span>pytest</span><span>Jest</span></div></div>
+      <div class="sk rv"><h4>Tự động hóa</h4><div class="chips"><span>n8n</span><span>Power Automate</span><span>Office Scripts</span><span>SharePoint</span><span>Excel / Power Query</span></div></div>
+      <div class="sk rv"><h4>Công cụ AI</h4><div class="chips"><span>ChatGPT (quản trị workspace Business) &amp; Codex</span><span>Claude &amp; Claude Code</span><span>Gemini &amp; Google AI Studio</span><span>GitHub Copilot</span><span>Google Antigravity</span><span>Dify</span><span>Ollama</span><span>LM Studio</span><span>HeyGen</span></div></div>
+      <div class="sk rv"><h4>Phân tích nghiệp vụ &amp; thiết kế</h4><div class="chips"><span>BRD / SOW</span><span>User flow</span><span>Figma</span><span>Kịch bản demo / UAT</span></div></div>
+      <div class="sk rv"><h4>Quản lý</h4><p>Điều phối nhóm · quản lý tiến độ · làm việc với các bên liên quan và nhà cung cấp · báo cáo chi phí · quản trị dữ liệu và tuân thủ · viết tài liệu kỹ thuật và hướng dẫn sử dụng.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="edu">
+  <div class="wrap">
+    <div class="eyebrow rv">05 · Học vấn</div>
+    <div class="edu rv">
+      <div>
+        <h3>Trường Đại học Công nghệ Thông tin, ĐHQG TP.HCM</h3>
+        <p>Cử nhân Khoa học Máy tính · Tốt nghiệp loại Giỏi · 10/2022 – 10/2025</p>
+      </div>
+      <div class="gpa"><b class="grad">8,32</b><span>GPA / 10,00</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <h2>Cùng xây dựng <span class="grad">sản phẩm AI</span> thực sự vận hành?</h2>
+      <p>Tôi sẵn sàng trao đổi về vị trí AI Engineer, sản phẩm LLM/RAG, OCR hoặc điều phối dự án AI.</p>
+      <div class="cinfo">
+        <a class="btn pri" href="mailto:antruong2477@gmail.com">✉ antruong2477@gmail.com</a>
+        <a class="btn" href="tel:+84946523711">☎ 0946 523 711</a>
+        <span class="btn">📍 TP. Hồ Chí Minh</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Trương Huỳnh Thúy An · AI Engineer</div></footer>
+
+<script>
+// scroll progress
+const bar=document.getElementById('bar');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+
+// count up
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);
+  const t=+e.target.dataset.count,s=performance.now(),d=1400;
+  (function f(n){const p=Math.min((n-s)/d,1);e.target.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+// typed text
+const words=['LLM & RAG','OCR & Computer Vision','Full-stack Engineering','Điều phối dự án AI'];
+const tp=document.getElementById('typed');let w=0,c=0,del=false;
+(function type(){const cur=words[w];tp.textContent=cur.slice(0,c);
+  if(!del&&c===cur.length){del=true;return setTimeout(type,1600)}
+  if(del&&c===0){del=false;w=(w+1)%words.length}
+  c+=del?-1:1;setTimeout(type,del?35:70)})();
+
+// card spotlight
+document.querySelectorAll('.proj').forEach(p=>p.addEventListener('mousemove',e=>{
+  const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+</script>
+</body>
+</html>
