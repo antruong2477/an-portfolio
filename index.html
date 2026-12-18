@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trương Huỳnh Thúy An — AI Engineer</title>
+<title>Trương Huỳnh Thúy An — Project Leader &amp; AI Engineer</title>
 <meta name="description" content="AI Engineer: LLM/RAG, OCR, xử lý dữ liệu và điều phối dự án. Đưa sản phẩm AI từ phân tích yêu cầu đến vận hành chính thức.">
-<meta property="og:title" content="Trương Huỳnh Thúy An — AI Engineer">
+<meta property="og:title" content="Trương Huỳnh Thúy An — Project Leader &amp; AI Engineer">
 <meta property="og:description" content="LLM/RAG · OCR · Full-stack · Điều phối dự án AI cho nhóm 16 người.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#070b14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307101f'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%237cf2d4'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#faf6f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e8590c'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#070b14; --bg2:#0b1220; --card:rgba(255,255,255,.035); --line:rgba(255,255,255,.09);
-  --txt:#e8edf6; --mut:#8b97ad; --a:#7cf2d4; --b:#7aa7ff; --c:#c28bff;
+  --bg:#faf6f0; --bg2:#f3ece2; --card:rgba(255,255,255,.75); --line:rgba(60,40,20,.12);
+  --txt:#1f1b16; --mut:#7a7068; --a:#e8590c; --b:#f08c00; --c:#d6336c;
   --grad:linear-gradient(120deg,var(--a),var(--b) 55%,var(--c));
   --r:20px;
 }
@@ -24,9 +24,9 @@
 html{scroll-behavior:smooth}
 body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0;z-index:-2;
-  background:radial-gradient(900px 500px at 85% -10%,rgba(122,167,255,.16),transparent 60%),
-             radial-gradient(700px 500px at 0% 20%,rgba(124,242,212,.10),transparent 60%),
-             radial-gradient(800px 600px at 50% 110%,rgba(194,139,255,.12),transparent 60%)}
+  background:radial-gradient(900px 500px at 85% -10%,rgba(240,140,0,.16),transparent 60%),
+             radial-gradient(700px 500px at 0% 20%,rgba(232,89,12,.10),transparent 60%),
+             radial-gradient(800px 600px at 50% 110%,rgba(214,51,108,.12),transparent 60%)}
 body::after{content:"";position:fixed;inset:0;z-index:-1;opacity:.5;pointer-events:none;
   background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
   background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 70%)}
@@ -36,33 +36,33 @@ a{color:inherit;text-decoration:none}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,11,20,.6);border-bottom:1px solid var(--line)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(250,246,240,.78);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
-.logo i{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#06101c;font-style:normal;font-weight:800;font-size:15px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#ffffff;font-style:normal;font-weight:800;font-size:15px}
 .links{display:flex;gap:26px;font-size:14px;color:var(--mut)}
 .links a:hover{color:var(--txt)}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14.5px;border:1px solid var(--line);background:var(--card);transition:.25s}
-.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.25)}
-.btn.pri{background:var(--grad);color:#06101c;border:none;box-shadow:0 10px 30px -8px rgba(122,167,255,.6)}
-.btn.pri:hover{box-shadow:0 14px 40px -6px rgba(124,242,212,.55)}
+.btn:hover{transform:translateY(-2px);border-color:rgba(60,40,20,.3)}
+.btn.pri{background:var(--grad);color:#ffffff;border:none;box-shadow:0 10px 30px -8px rgba(240,140,0,.6)}
+.btn.pri:hover{box-shadow:0 14px 40px -6px rgba(232,89,12,.55)}
 .nav-cta{padding:9px 18px;font-size:13.5px}
 
 /* HERO */
 .hero{padding:170px 0 90px;position:relative}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;color:var(--mut)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 rgba(124,242,212,.7);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(124,242,212,0)}100%{box-shadow:0 0 0 0 rgba(124,242,212,0)}}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 rgba(232,89,12,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(232,89,12,0)}100%{box-shadow:0 0 0 0 rgba(232,89,12,0)}}
 h1{font-size:clamp(40px,7vw,84px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:26px 0 22px}
 .role{font-size:clamp(18px,2.4vw,26px);color:var(--mut);font-weight:400;min-height:1.6em}
 .role b{color:var(--txt);font-weight:600}
 .cursor{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
-.lead{max-width:680px;margin:26px 0 38px;color:#b4bfd2;font-size:17px}
+.lead{max-width:680px;margin:26px 0 38px;color:#4d453d;font-size:17px}
 .cta{display:flex;flex-wrap:wrap;gap:14px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
-.stat{padding:26px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);position:relative;overflow:hidden}
-.stat::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 120px at 0 0,rgba(124,242,212,.12),transparent);opacity:0;transition:.4s}
+.stat{box-shadow:0 8px 30px -18px rgba(90,60,20,.35);padding:26px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 120px at 0 0,rgba(232,89,12,.12),transparent);opacity:0;transition:.4s}
 .stat:hover::before{opacity:1}
 .stat .n{font-size:clamp(34px,4.5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1}
 .stat .l{margin-top:10px;font-size:13.5px;color:var(--mut)}
@@ -76,59 +76,59 @@ h2{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.03em;line-height:1.12;font-
 
 /* ABOUT */
 .about{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
-.about p{color:#b4bfd2;font-size:17px;margin-bottom:16px}
+.about p{color:#4d453d;font-size:17px;margin-bottom:16px}
 .about p strong{color:var(--txt);font-weight:600}
 .pillars{display:grid;gap:14px}
 .pillar{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card);display:flex;gap:16px;align-items:flex-start;transition:.3s}
-.pillar:hover{transform:translateX(6px);border-color:rgba(124,242,212,.4)}
-.pillar .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,rgba(124,242,212,.18),rgba(122,167,255,.18))}
+.pillar:hover{transform:translateX(6px);border-color:rgba(232,89,12,.4)}
+.pillar .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,rgba(232,89,12,.18),rgba(240,140,0,.18))}
 .pillar h4{font-size:15.5px;margin-bottom:2px}
 .pillar span{font-size:13.5px;color:var(--mut)}
 
 /* TIMELINE */
 .tl{position:relative;padding-left:34px}
 .tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--a),var(--b),transparent)}
-.job{position:relative;margin-bottom:36px;padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);transition:.3s}
-.job:hover{border-color:rgba(122,167,255,.4);transform:translateY(-3px)}
-.job::before{content:"";position:absolute;left:-34px;top:36px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--a);box-shadow:0 0 18px rgba(124,242,212,.6)}
-.job.old::before{border-color:var(--b);box-shadow:0 0 18px rgba(122,167,255,.5)}
+.job{box-shadow:0 10px 34px -22px rgba(90,60,20,.4);position:relative;margin-bottom:36px;padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);transition:.3s}
+.job:hover{border-color:rgba(240,140,0,.4);transform:translateY(-3px)}
+.job::before{content:"";position:absolute;left:-34px;top:36px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--a);box-shadow:0 0 18px rgba(232,89,12,.6)}
+.job.old::before{border-color:var(--b);box-shadow:0 0 18px rgba(240,140,0,.5)}
 .jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-bottom:6px}
 .jh h3{font-size:22px;letter-spacing:-.02em}
-.date{font-size:13px;color:var(--a);font-family:'JetBrains Mono',monospace;padding:4px 12px;border:1px solid rgba(124,242,212,.3);border-radius:999px;align-self:flex-start}
+.date{font-size:13px;color:var(--a);font-family:'JetBrains Mono',monospace;padding:4px 12px;border:1px solid rgba(232,89,12,.3);border-radius:999px;align-self:flex-start}
 .co{color:var(--mut);font-weight:500;margin-bottom:16px}
 .job ul{list-style:none;display:grid;gap:11px}
-.job li{position:relative;padding-left:22px;color:#b4bfd2;font-size:15.5px}
+.job li{position:relative;padding-left:22px;color:#4d453d;font-size:15.5px}
 .job li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:2px;background:var(--grad)}
 .job li b{color:var(--txt);font-weight:600}
 
 /* PROJECTS */
 .featured{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.proj{padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);position:relative;overflow:hidden;display:flex;flex-direction:column;transition:.35s}
-.proj::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at var(--mx,50%) var(--my,0%),rgba(122,167,255,.14),transparent 70%);opacity:0;transition:.3s;pointer-events:none}
-.proj:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.22)}
+.proj{box-shadow:0 10px 34px -20px rgba(90,60,20,.4);padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);position:relative;overflow:hidden;display:flex;flex-direction:column;transition:.35s}
+.proj::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at var(--mx,50%) var(--my,0%),rgba(240,140,0,.14),transparent 70%);opacity:0;transition:.3s;pointer-events:none}
+.proj:hover{transform:translateY(-5px);border-color:rgba(60,40,20,.28)}
 .proj:hover::after{opacity:1}
-.proj.hero-p{grid-column:1/-1;background:linear-gradient(135deg,rgba(124,242,212,.07),rgba(122,167,255,.06) 50%,rgba(194,139,255,.07));border-color:rgba(124,242,212,.25)}
+.proj.hero-p{grid-column:1/-1;background:linear-gradient(135deg,rgba(232,89,12,.07),rgba(240,140,0,.06) 50%,rgba(214,51,108,.07));border-color:rgba(232,89,12,.25)}
 .tag{display:inline-block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;padding:4px 11px;border-radius:999px;margin-bottom:16px;align-self:flex-start}
-.tag.live{background:rgba(124,242,212,.12);color:var(--a);border:1px solid rgba(124,242,212,.35)}
-.tag.lead{background:rgba(194,139,255,.12);color:var(--c);border:1px solid rgba(194,139,255,.35);margin:0 0 16px;max-width:none;font-size:11.5px;padding:4px 11px}
-.tag.dev{background:rgba(122,167,255,.12);color:var(--b);border:1px solid rgba(122,167,255,.35)}
+.tag.live{background:rgba(232,89,12,.12);color:var(--a);border:1px solid rgba(232,89,12,.35)}
+.tag.lead{background:rgba(214,51,108,.12);color:var(--c);border:1px solid rgba(214,51,108,.35);margin:0 0 16px;max-width:none;font-size:11.5px;padding:4px 11px}
+.tag.dev{background:rgba(240,140,0,.12);color:var(--b);border:1px solid rgba(240,140,0,.35)}
 .tags{display:flex;gap:8px;flex-wrap:wrap}
 .proj h3{font-size:22px;letter-spacing:-.02em;margin-bottom:10px}
-.proj p{color:#b4bfd2;font-size:15px;margin-bottom:14px}
+.proj p{color:#4d453d;font-size:15px;margin-bottom:14px}
 .proj ul{list-style:none;display:grid;gap:8px;margin-bottom:18px}
-.proj li{font-size:14.5px;color:#b4bfd2;padding-left:18px;position:relative}
+.proj li{font-size:14.5px;color:#4d453d;padding-left:18px;position:relative}
 .proj li::before{content:"▹";position:absolute;left:0;color:var(--a)}
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 22px}
-.m{padding:14px 16px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--line)}
+.m{padding:14px 16px;border-radius:14px;background:rgba(60,40,20,.04);border:1px solid var(--line)}
 .m b{display:block;font-size:22px;letter-spacing:-.02em}
 .m span{font-size:12.5px;color:var(--mut)}
 .stack{margin-top:auto;display:flex;flex-wrap:wrap;gap:7px}
-.stack span{font-size:12px;font-family:'JetBrains Mono',monospace;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#aab6cc}
+.stack span{font-size:12px;font-family:'JetBrains Mono',monospace;padding:4px 10px;border-radius:8px;background:rgba(60,40,20,.05);border:1px solid var(--line);color:#5c534a}
 .h3s{margin:64px 0 22px;font-size:20px;display:flex;align-items:center;gap:14px}
 .h3s::after{content:"";flex:1;height:1px;background:var(--line)}
 .others{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .o{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:.3s}
-.o:hover{border-color:rgba(194,139,255,.4);transform:translateY(-3px)}
+.o:hover{border-color:rgba(214,51,108,.4);transform:translateY(-3px)}
 .o h4{font-size:16px;margin-bottom:8px;letter-spacing:-.01em}
 .o p{font-size:14px;color:var(--mut)}
 
@@ -138,9 +138,9 @@ h2{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.03em;line-height:1.12;font-
 .sk.wide{grid-column:1/-1}
 .sk h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;color:var(--b);margin-bottom:16px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{font-size:13.5px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.045);border:1px solid var(--line);transition:.25s;cursor:default}
-.chips span:hover{background:rgba(124,242,212,.12);border-color:rgba(124,242,212,.45);transform:translateY(-2px)}
-.sk p{font-size:14.5px;color:#b4bfd2}
+.chips span{font-size:13.5px;padding:7px 14px;border-radius:999px;background:rgba(60,40,20,.05);border:1px solid var(--line);transition:.25s;cursor:default}
+.chips span:hover{background:rgba(232,89,12,.12);border-color:rgba(232,89,12,.45);transform:translateY(-2px)}
+.sk p{font-size:14.5px;color:#4d453d}
 
 /* EDU + CONTACT */
 .edu{padding:32px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
@@ -149,9 +149,9 @@ h2{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.03em;line-height:1.12;font-
 .gpa{text-align:right}
 .gpa b{font-size:42px;letter-spacing:-.03em;display:block;line-height:1}
 .gpa span{font-size:13px;color:var(--mut)}
-.contact{text-align:center;padding:70px 30px;border:1px solid rgba(124,242,212,.25);border-radius:32px;background:linear-gradient(135deg,rgba(124,242,212,.08),rgba(122,167,255,.07),rgba(194,139,255,.09));position:relative;overflow:hidden}
+.contact{text-align:center;padding:70px 30px;border:1px solid rgba(232,89,12,.25);border-radius:32px;background:linear-gradient(135deg,rgba(232,89,12,.08),rgba(240,140,0,.07),rgba(214,51,108,.09));position:relative;overflow:hidden}
 .contact h2{margin-bottom:14px}
-.contact p{color:#b4bfd2;max-width:540px;margin:0 auto 32px}
+.contact p{color:#4d453d;max-width:540px;margin:0 auto 32px}
 .cinfo{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
 footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
 
@@ -190,8 +190,8 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
   <div class="wrap">
     <div class="badge rv"><span class="dot"></span> Sẵn sàng cho cơ hội mới · TP. Hồ Chí Minh</div>
     <h1 class="rv">Trương Huỳnh<br><span class="grad">Thúy An</span></h1>
-    <div class="role rv"><b>AI Engineer</b> · <span id="typed"></span><span class="cursor"></span></div>
-    <p class="lead rv">Đưa sản phẩm AI và hệ thống web doanh nghiệp từ <strong>phân tích yêu cầu đến vận hành chính thức</strong>. Mạnh về Python, LLM/RAG, OCR và xử lý dữ liệu; đồng thời điều phối nhóm 16 người để biến bài toán vận hành thành giải pháp kỹ thuật.</p>
+    <div class="role rv"><b>Project Leader &amp; AI Engineer</b> · <span id="typed"></span><span class="cursor"></span></div>
+    <p class="lead rv">Vừa dẫn dắt dự án, vừa trực tiếp code AI. Đưa sản phẩm AI và hệ thống web doanh nghiệp từ <strong>phân tích yêu cầu đến vận hành chính thức</strong>. Mạnh về Python, LLM/RAG, OCR và xử lý dữ liệu; điều phối nhóm 16 người để biến bài toán vận hành thành giải pháp kỹ thuật.</p>
     <div class="cta rv">
       <a href="#projects" class="btn pri">Xem dự án →</a>
       <a href="mailto:antruong2477@gmail.com" class="btn">✉ antruong2477@gmail.com</a>
@@ -212,7 +212,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
     <h2 class="rv">Kỹ sư AI hiểu cả <span class="grad">code lẫn vận hành</span></h2>
     <div class="about">
       <div class="rv">
-        <p>Tôi là AI Engineer có kinh nghiệm thực tế đưa sản phẩm AI vào <strong>vận hành chính thức</strong> trong môi trường doanh nghiệp, làm việc trực tiếp với Nhân sự, Marketing, Kinh doanh, Pháp chế, An toàn thông tin và Ban Lãnh đạo.</p>
+        <p>Tôi là Project Leader kiêm AI Engineer, có kinh nghiệm thực tế đưa sản phẩm AI vào <strong>vận hành chính thức</strong> trong môi trường doanh nghiệp, làm việc trực tiếp với Nhân sự, Marketing, Kinh doanh, Pháp chế, An toàn thông tin và Ban Lãnh đạo.</p>
         <p>Thế mạnh của tôi là <strong>Python, LLM/RAG, OCR và xử lý dữ liệu</strong>, cùng khả năng làm trọn vòng đời: BRD/SOW, kiến trúc, lập trình full-stack, kiểm thử, CI/CD, demo, UAT và nghiệm thu.</p>
         <p>Nền tảng nghiên cứu Deep Learning vững: từng tự thiết kế mô hình lai <strong>Swin Transformer + ResNet50</strong>. Tốt nghiệp Cử nhân Khoa học Máy tính loại Giỏi, GPA 8,32/10.</p>
       </div>
@@ -233,13 +233,21 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
     <p class="sub rv">Từ thực tập AI Engineer đến vai trò vừa làm kỹ thuật vừa điều phối danh mục dự án AI toàn tập đoàn.</p>
     <div class="tl">
       <div class="job rv">
-        <div class="jh"><h3>AI Engineer <span style="color:var(--mut);font-weight:500;font-size:16px">(kiêm điều phối dự án)</span></h3><span class="date">04/2026 – nay</span></div>
+        <div class="jh"><h3>Project Leader <span style="color:var(--mut);font-weight:500;font-size:16px">(kiêm AI Engineer – trực tiếp phát triển AI)</span></h3><span class="date">11/2026 – nay</span></div>
         <div class="co">CT Group</div>
         <ul>
-          <li>Xây dựng và đưa vào vận hành các giải pháp AI cho khối Nhân sự, Marketing, Kinh doanh và Vận hành; góp phần vào danh mục <b>30 dự án AI, 12 sản phẩm đã go-live</b>, tiết kiệm khoảng <b>30 ngày công/tháng</b>.</li>
+          <li>Vừa <b>dẫn dắt dự án</b>, vừa <b>trực tiếp lập trình và phát triển các sản phẩm AI</b>; góp phần vào danh mục <b>30 dự án AI, 12 sản phẩm đã go-live</b>, tiết kiệm khoảng <b>30 ngày công/tháng</b>.</li>
           <li>Điều phối <b>nhóm 16 nhân sự</b> (Dev, AI Engineer, QC) xuyên suốt vòng đời: phân tích yêu cầu, BRD/SOW, lập kế hoạch, kiểm soát tiến độ, demo, UAT và nghiệm thu.</li>
           <li>Quản lý nguồn lực AI: theo dõi chi phí, lập kế hoạch tháng, đề xuất cấp tài khoản và hạn mức API, quản lý nhà cung cấp và API key theo từng môi trường.</li>
           <li>Phối hợp Pháp chế và An toàn thông tin để sản phẩm AI tuân thủ quản trị dữ liệu: <b>phân quyền truy cập, kiểm soát dữ liệu gửi ra dịch vụ bên ngoài, audit log</b>.</li>
+        </ul>
+      </div>
+      <div class="job rv">
+        <div class="jh"><h3>AI Engineer</h3><span class="date">04/2026 – 10/2026</span></div>
+        <div class="co">CT Group</div>
+        <ul>
+          <li>Xây dựng và đưa vào vận hành các giải pháp AI cho khối Nhân sự, Marketing, Kinh doanh và Vận hành.</li>
+          <li>Thiết kế và phát triển hệ thống CRM toàn tập đoàn, chatbot RAG, hệ thống AI đánh giá nhân sự và các sản phẩm AI nêu ở mục Dự án.</li>
           <li>Số hóa quy trình Chăm sóc khách hàng bằng luồng tự động hợp nhất dữ liệu, phát hiện trùng lặp và dashboard KPI tự cập nhật (Power Automate, Office Scripts, SharePoint).</li>
         </ul>
       </div>
@@ -379,7 +387,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
   <div class="wrap">
     <div class="contact rv">
       <h2>Cùng xây dựng <span class="grad">sản phẩm AI</span> thực sự vận hành?</h2>
-      <p>Tôi sẵn sàng trao đổi về vị trí AI Engineer, sản phẩm LLM/RAG, OCR hoặc điều phối dự án AI.</p>
+      <p>Tôi sẵn sàng trao đổi về vị trí AI Engineer, Project Leader dự án AI, sản phẩm LLM/RAG hoặc OCR.</p>
       <div class="cinfo">
         <a class="btn pri" href="mailto:antruong2477@gmail.com">✉ antruong2477@gmail.com</a>
         <a class="btn" href="tel:+84946523711">☎ 0946 523 711</a>
@@ -389,7 +397,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
   </div>
 </section>
 
-<footer><div class="wrap">© 2026 Trương Huỳnh Thúy An · AI Engineer</div></footer>
+<footer><div class="wrap">© 2026 Trương Huỳnh Thúy An · Project Leader &amp; AI Engineer</div></footer>
 
 <script>
 // scroll progress
