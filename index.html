@@ -49,7 +49,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .nav-cta{padding:9px 18px;font-size:13.5px}
 
 /* HERO */
-.hero{padding:170px 0 90px;position:relative}
+.hero{padding:150px 0 0;position:relative;overflow:hidden}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;color:var(--mut)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 rgba(29,95,209,.7);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(29,95,209,0)}100%{box-shadow:0 0 0 0 rgba(29,95,209,0)}}
@@ -170,6 +170,52 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
 }
 @media(max-width:560px){.others{grid-template-columns:1fr}.gpa{text-align:left}.job,.proj{padding:22px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ===== v2 visual upgrade ===== */
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;z-index:-1;animation:float 14s ease-in-out infinite}
+.blob.b1{width:380px;height:380px;background:rgba(var(--ar),.35);top:40px;right:-60px}
+.blob.b2{width:300px;height:300px;background:rgba(14,148,184,.30);top:420px;left:-80px;animation-delay:-5s}
+.blob.b3{width:260px;height:260px;background:rgba(139,90,43,.20);bottom:-40px;right:24%;animation-delay:-9s}
+@keyframes float{50%{transform:translate(30px,-34px) scale(1.08)}}
+:root{--ar:29,95,209}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.pwrap{position:relative;perspective:900px}
+.pcard{position:relative;border-radius:28px;padding:34px 30px 30px;background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(255,255,255,.7));border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(60,40,20,.45),0 0 0 8px rgba(255,255,255,.35);transition:transform .15s ease-out;transform-style:preserve-3d}
+.ava{width:128px;height:128px;margin:0 auto 20px;border-radius:50%;padding:4px;background:var(--grad);position:relative}
+.ava .in{width:100%;height:100%;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:46px;font-weight:800;letter-spacing:-.04em;overflow:hidden;position:relative}
+.ava .in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ava::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1.5px dashed rgba(var(--ar),.35);animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pcard h3{text-align:center;font-size:20px;letter-spacing:-.02em}
+.pcard .pr{text-align:center;color:var(--mut);font-size:14px;margin:2px 0 20px}
+.pfacts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pf{padding:12px 14px;border-radius:14px;background:rgba(60,40,20,.045);border:1px solid var(--line)}
+.pf b{display:block;font-size:22px;letter-spacing:-.02em;line-height:1.1}
+.pf span{font-size:12px;color:var(--mut)}
+.fchip{position:absolute;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12.5px;font-weight:600;box-shadow:0 14px 30px -14px rgba(60,40,20,.5);animation:float 7s ease-in-out infinite;white-space:nowrap}
+.fchip.c1{top:-14px;left:-26px}.fchip.c2{top:90px;right:-34px;animation-delay:-2s}.fchip.c3{bottom:110px;left:-40px;animation-delay:-4s}.fchip.c4{bottom:-30px;right:-6px;animation-delay:-1s}
+.marq{border-block:1px solid var(--line);background:rgba(255,255,255,.55);overflow:hidden;padding:18px 0;margin-top:30px}
+.mtrack{display:flex;gap:46px;width:max-content;animation:marq 38s linear infinite}
+.mtrack span{font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--mut);white-space:nowrap}
+.mtrack span::before{content:"◆";color:var(--a);margin-right:14px;font-size:10px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 20px}
+.ft{padding:18px 18px 16px;border-radius:16px;background:rgba(255,255,255,.75);border:1px solid var(--line);transition:.3s}
+.ft:hover{transform:translateY(-3px);border-color:rgba(var(--ar),.4)}
+.ft i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:12px;color:#fff;background:var(--grad);padding:3px 9px;border-radius:8px}
+.ft h5{font-size:15px;margin:10px 0 4px;letter-spacing:-.01em}
+.ft p{font-size:13.5px;color:var(--mut);margin:0}
+.note{font-size:13.5px;color:var(--mut);padding:12px 16px;border-left:3px solid var(--a);background:rgba(var(--ar),.05);border-radius:0 12px 12px 0;margin-bottom:18px}
+.fl{list-style:none;display:grid;gap:9px;margin-bottom:18px}
+.fl li{position:relative;padding-left:28px;font-size:14.5px;color:#4d453d}
+.fl li::before{content:"✓";position:absolute;left:0;top:1px;width:19px;height:19px;border-radius:50%;background:rgba(var(--ar),.12);color:var(--a);font-size:11px;font-weight:700;display:grid;place-items:center}
+.fl li b{color:var(--txt)}
+.proj h4.fh{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;color:var(--b);margin:4px 0 10px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.badge-edu{display:inline-block;margin-top:10px;padding:5px 14px;border-radius:999px;background:var(--grad);color:#fff;font-size:12.5px;font-weight:600}
+.links a.on{color:var(--txt);font-weight:600}
+h2{position:relative}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.pwrap{max-width:380px;margin:20px auto 0}.fgrid,.trio{grid-template-columns:1fr}.fchip.c1{left:-8px}.fchip.c3{left:-8px}.fchip.c2{right:-8px}}
 @media print{body::before,body::after,nav,.progress{display:none}.rv{opacity:1;transform:none}body{background:#fff;color:#000}}
 </style>
 </head>
@@ -187,23 +233,36 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
 </nav>
 
 <header class="hero" id="top">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
   <div class="wrap">
-    <div class="badge rv"><span class="dot"></span> TP. Hồ Chí Minh · Đang làm việc tại CT Group</div>
-    <h1 class="rv">Trương Huỳnh<br><span class="grad">Thúy An</span></h1>
-    <div class="role rv"><b>Project Leader &amp; AI Engineer</b> · <span id="typed"></span><span class="cursor"></span></div>
-    <p class="lead rv">Phát triển và triển khai các sản phẩm AI và hệ thống web cho doanh nghiệp, từ <strong>phân tích yêu cầu đến vận hành</strong>. Chuyên môn gồm Python, LLM/RAG, Computer Vision, OCR và xử lý dữ liệu; đồng thời điều phối nhóm phát triển 16 người.</p>
-    <div class="cta rv">
-      <a href="#projects" class="btn pri">Xem dự án →</a>
-      <a href="mailto:antruong2477@gmail.com" class="btn">✉ antruong2477@gmail.com</a>
-    </div>
-
-    <div class="stats">
-      <div class="stat rv"><div class="n grad"><span data-count="30">0</span></div><div class="l">dự án AI trong danh mục</div></div>
-      <div class="stat rv"><div class="n grad"><span data-count="12">0</span></div><div class="l">sản phẩm đã go-live</div></div>
-      <div class="stat rv"><div class="n grad"><span data-count="7">0</span></div><div class="l">AI Agent nội bộ được vận hành</div></div>
-      <div class="stat rv"><div class="n grad"><span data-count="16">0</span></div><div class="l">nhân sự điều phối (Dev · AI · QC)</div></div>
+    <div class="hero-grid">
+      <div>
+        <div class="badge rv"><span class="dot"></span> TP. Hồ Chí Minh · Đang làm việc tại CT Group</div>
+        <h1 class="rv">Trương Huỳnh<br><span class="grad">Thúy An</span></h1>
+        <div class="role rv"><b>Project Leader &amp; AI Engineer</b> · <span id="typed"></span><span class="cursor"></span></div>
+        <p class="lead rv">Phát triển và triển khai các sản phẩm AI và hệ thống web cho doanh nghiệp, từ <strong>phân tích yêu cầu đến vận hành</strong>. Chuyên môn gồm Python, LLM/RAG, Computer Vision, OCR và xử lý dữ liệu; đồng thời điều phối nhóm phát triển 16 người.</p>
+        <div class="cta rv">
+          <a href="#projects" class="btn pri">Xem dự án →</a>
+          <a href="mailto:antruong2477@gmail.com" class="btn">✉ antruong2477@gmail.com</a>
+        </div>
+      </div>
+      <div class="pwrap rv">
+        <div class="pcard" id="pcard">
+          <div class="ava"><div class="in"><span class="grad">TA</span><img src="an.jpg" alt="Trương Huỳnh Thúy An" onerror="this.remove()"></div></div>
+          <h3>Trương Huỳnh Thúy An</h3>
+          <div class="pr">Project Leader &amp; AI Engineer · CT Group</div>
+          <div class="pfacts">
+            <div class="pf"><b class="grad">16</b><span>nhân sự điều phối</span></div>
+            <div class="pf"><b class="grad">30</b><span>dự án AI trong danh mục</span></div>
+            <div class="pf"><b class="grad">12</b><span>sản phẩm đã go-live</span></div>
+            <div class="pf"><b class="grad">7</b><span>AI Agent nội bộ</span></div>
+          </div>
+        </div>
+        <span class="fchip c1">LLM · RAG</span><span class="fchip c2">Computer Vision</span><span class="fchip c3">OCR</span><span class="fchip c4">CRM · Full-stack</span>
+      </div>
     </div>
   </div>
+  <div class="marq"><div class="mtrack" id="mtrack"></div></div>
 </header>
 
 <section id="about">
@@ -269,87 +328,134 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
   <div class="wrap">
     <div class="eyebrow rv">03 · Dự án</div>
     <h2 class="rv">Dự án <span class="grad">đã thực hiện</span></h2>
-    <p class="sub rv">Một số sản phẩm đã tham gia xây dựng và dẫn dắt, từ hệ thống CRM quy mô triệu hồ sơ đến chatbot RAG cho tài liệu mật.</p>
+    <p class="sub rv">Các sản phẩm đã tham gia xây dựng, dẫn dắt hoặc điều phối, kèm những tính năng chính của từng sản phẩm.</p>
 
     <div class="featured">
       <article class="proj hero-p rv">
         <div class="tags"><span class="tag lead">Dẫn dắt dự án</span><span class="tag dev">Full-stack</span></div>
         <h3>Áo Trời — Hệ thống CRM quản lý quan hệ khách hàng toàn tập đoàn</h3>
-        <p>Làm trọn quy trình: BRD/SOW, kiến trúc, lập trình full-stack, kiểm thử và triển khai. Thiết kế cho quy mô từ 1 triệu hồ sơ khách hàng.</p>
-        <div class="metrics">
-          <div class="m"><b class="grad">1 triệu+</b><span>hồ sơ – quy mô thiết kế</span></div>
-          <div class="m"><b class="grad">~12 ms</b><span>tải trang</span></div>
-          <div class="m"><b class="grad">6,8 giây</b><span>nhập 100.000 dòng</span></div>
-          <div class="m"><b class="grad">92</b><span>bài kiểm thử tự động – đều đạt</span></div>
+        <p>Làm trọn quy trình từ BRD/SOW, kiến trúc, lập trình full-stack đến kiểm thử và triển khai. Thiết kế để vận hành với quy mô từ 1 triệu hồ sơ khách hàng.</p>
+        <h4 class="fh">Tính năng nổi bật</h4>
+        <div class="fgrid">
+          <div class="ft"><i>01</i><h5>Phân quyền đến từng dòng dữ liệu</h5><p>Dùng Row-Level Security của PostgreSQL: mỗi người dùng chỉ thấy các hồ sơ được phép xem.</p></div>
+          <div class="ft"><i>02</i><h5>Chia sẻ hồ sơ 4 mức quyền</h5><p>Chủ hồ sơ chia sẻ cho đồng nghiệp theo từng mức quyền khác nhau.</p></div>
+          <div class="ft"><i>03</i><h5>Nhập file Excel lớn, xử lý trùng</h5><p>Nhập 100.000 dòng trong 6,8 giây, tự phát hiện và xử lý hồ sơ trùng lặp.</p></div>
+          <div class="ft"><i>04</i><h5>OCR danh thiếp</h5><p>Nhận dạng thông tin từ danh thiếp để đưa vào hồ sơ khách hàng.</p></div>
+          <div class="ft"><i>05</i><h5>Theo dõi tin tức khách hàng</h5><p>Tự theo dõi tin tức để phát hiện thay đổi chức danh của khách hàng.</p></div>
+          <div class="ft"><i>06</i><h5>Bảo mật &amp; tiện ích</h5><p>Đăng nhập 2 lớp, lịch âm/dương và dashboard tổng hợp.</p></div>
         </div>
-        <ul>
-          <li>Phân quyền tới từng dòng dữ liệu (Row-Level Security), chia sẻ hồ sơ 4 mức quyền, nhập file Excel lớn có xử lý trùng.</li>
-          <li>Tích hợp AI: OCR danh thiếp, tự theo dõi tin tức để phát hiện thay đổi chức danh khách hàng.</li>
-          <li>Đăng nhập 2 lớp, lịch âm/dương, dashboard.</li>
-        </ul>
+        <div class="note">Hiệu năng và chất lượng: tải trang khoảng 12 ms, 92 bài kiểm thử tự động đều đạt.</div>
         <div class="stack"><span>PostgreSQL RLS</span><span>NestJS</span><span>Next.js</span><span>Redis/BullMQ</span><span>Docker</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag live">Đang vận hành</span></div>
         <h3>Hệ thống AI đánh giá nhân sự</h3>
-        <p>Hồ sơ PDF → OCR → giao diện chỉnh sửa nội dung → AI chấm điểm → xuất báo cáo PDF. Dùng cho đánh giá thử việc, tái ký hợp đồng và định kỳ.</p>
-        <ul><li>Tham gia phát triển công cụ AI sàng lọc CV ứng viên.</li></ul>
+        <p>Hỗ trợ bộ phận Nhân sự đánh giá hồ sơ nhân viên theo quy trình số hóa từ đầu đến cuối.</p>
+        <h4 class="fh">Tính năng nổi bật</h4>
+        <ul class="fl">
+          <li>Nhập hồ sơ PDF và nhận dạng nội dung bằng OCR.</li>
+          <li>Giao diện cho phép kiểm tra, chỉnh sửa nội dung đã nhận dạng.</li>
+          <li>AI chấm điểm và xuất báo cáo đánh giá dạng PDF.</li>
+          <li>Dùng cho đánh giá thử việc, tái ký hợp đồng và đánh giá định kỳ.</li>
+          <li>Tham gia phát triển công cụ AI sàng lọc CV ứng viên.</li>
+        </ul>
         <div class="stack"><span>Python</span><span>Frappe</span><span>Vue</span><span>OpenAI API</span><span>PyMuPDF</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag dev">RAG · Bảo mật</span></div>
         <h3>Chatbot RAG cho tài liệu mật, có phân quyền</h3>
-        <p>Chỉ trả lời từ tài liệu người hỏi được phép đọc, có trích dẫn đã kiểm chứng, hỏi đáp song ngữ Việt/Anh.</p>
-        <ul><li>Chống prompt injection, có audit log.</li><li><b style="color:var(--txt)">89 bài kiểm thử, không rò rỉ dữ liệu.</b></li></ul>
+        <p>Chatbot hỏi đáp trên kho tài liệu nội bộ nhạy cảm mà không làm lộ dữ liệu vượt quyền.</p>
+        <h4 class="fh">Tính năng nổi bật</h4>
+        <ul class="fl">
+          <li>Chỉ trả lời từ tài liệu mà người hỏi được phép đọc (phân quyền SharePoint / Entra ID).</li>
+          <li>Câu trả lời kèm trích dẫn nguồn đã được kiểm chứng.</li>
+          <li>Hỏi đáp song ngữ Việt/Anh.</li>
+          <li>Chống prompt injection và có audit log.</li>
+          <li>89 bài kiểm thử, không ghi nhận rò rỉ dữ liệu.</li>
+        </ul>
         <div class="stack"><span>Python</span><span>FastAPI</span><span>Embeddings</span><span>SharePoint / Entra ID</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag live">Đang vận hành</span></div>
         <h3>Trợ lý AI cho trang tin nội bộ</h3>
-        <p>Chatbot tìm kiếm lai BM25 + vector (RRF), trả lời dạng streaming, tóm tắt bài bằng AI và đọc bài thành audio (TTS) 2 chế độ.</p>
+        <p>Trợ lý giúp nhân viên tìm, đọc và nghe tin nội bộ nhanh hơn.</p>
+        <h4 class="fh">Tính năng nổi bật</h4>
+        <ul class="fl">
+          <li>Chatbot tìm kiếm lai BM25 + vector (RRF).</li>
+          <li>Trả lời dạng streaming.</li>
+          <li>Tóm tắt bài viết bằng AI.</li>
+          <li>Đọc bài thành audio (TTS) với 2 chế độ.</li>
+        </ul>
         <div class="stack"><span>Django</span><span>React</span><span>OpenAI</span><span>edge-tts</span><span>Docker</span><span>Nginx</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag lead">Phân tích &amp; thiết kế</span></div>
         <h3>Nền tảng OCR số hóa hồ sơ lưu trữ</h3>
-        <p>Khảo sát nghiệp vụ, viết BRD, thiết kế luồng scan → OCR → đối soát → đóng gói; thiết kế kiến trúc backend và giao diện quản lý.</p>
+        <p>Số hóa hồ sơ lưu trữ theo một quy trình khép kín.</p>
+        <h4 class="fh">Phạm vi đảm nhiệm</h4>
+        <ul class="fl">
+          <li>Khảo sát nghiệp vụ và viết BRD.</li>
+          <li>Thiết kế luồng scan → OCR → đối soát → đóng gói.</li>
+          <li>Thiết kế kiến trúc backend.</li>
+          <li>Thiết kế giao diện quản lý.</li>
+        </ul>
         <div class="stack"><span>FastAPI</span><span>PostgreSQL</span><span>Celery</span><span>Redis</span><span>MinIO</span><span>OpenCV</span><span>Vue 3</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag dev">Dự án cá nhân</span></div>
         <h3>Công cụ phiên dịch giọng nói thời gian thực</h3>
-        <p>Giọng nói → văn bản (STT) → LLM dịch dạng streaming → đọc lại bằng giọng nói (TTS), truyền qua WebSocket.</p>
+        <p>Dịch lời nói sang ngôn ngữ khác và đọc lại ngay.</p>
+        <h4 class="fh">Tính năng nổi bật</h4>
+        <ul class="fl">
+          <li>Giọng nói → văn bản (STT).</li>
+          <li>LLM dịch dạng streaming.</li>
+          <li>Đọc lại bằng giọng nói (TTS).</li>
+          <li>Truyền dữ liệu qua WebSocket.</li>
+        </ul>
         <div class="stack"><span>FastAPI</span><span>WebSocket</span><span>OpenAI / Gemini</span></div>
-      </article>
-
-      <article class="proj rv">
-        <div class="tags"><span class="tag dev">Dự án cá nhân · đang phát triển</span></div>
-        <h3>Công cụ OCR đa năng</h3>
-        <p>Công cụ OCR đa dụng, có nhận dạng chữ viết tay tiếng Việt.</p>
-        <div class="stack"><span>Python</span><span>OpenCV</span><span>Tesseract</span><span>VietOCR</span><span>PyMuPDF</span><span>FastAPI</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag dev">Nghiên cứu · UIT, ĐHQG-HCM</span></div>
         <h3>Nhận diện cảm xúc khuôn mặt bằng Deep Learning</h3>
-        <p>Đồ án môn Nhận dạng (03–05/2025). Thiết kế mô hình lai <b style="color:var(--txt)">Swin Transformer + ResNet50</b>, đạt độ chính xác <b style="color:var(--txt)">71,73%</b> trên bộ dữ liệu FER2013.</p>
+        <p>Đồ án môn Nhận dạng (03–05/2025).</p>
+        <h4 class="fh">Kết quả</h4>
+        <ul class="fl">
+          <li>Tự thiết kế mô hình lai <b>Swin Transformer + ResNet50</b>.</li>
+          <li>Đạt độ chính xác <b>71,73%</b> trên bộ dữ liệu FER2013.</li>
+        </ul>
         <div class="stack"><span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>OpenCV</span></div>
       </article>
     </div>
 
-    <div class="h3s rv">Dự án khác đã tham gia / điều phối</div>
-    <div class="others">
-      <div class="o rv"><h4>Nền tảng bán hàng bất động sản</h4><p>CRM web, app bán hàng và bộ công cụ bán hàng số (eSaleKit); phân tích nghiệp vụ, rà soát chức năng, điều phối Dev và QC.</p></div>
-      <div class="o rv"><h4>Hệ thống thương mại điện tử UAV</h4><p>Website bán hàng, trang quản trị và eSaleKit; điều phối demo, UAT, nghiệm thu.</p></div>
-      <div class="o rv"><h4>AI lập biên bản họp</h4><p>Ghi âm thành văn bản (STT), tự trích xuất công việc; điều phối cải tiến theo phản hồi người dùng.</p></div>
-      <div class="o rv"><h4>AI đánh giá tờ trình <span style="color:var(--a);font-size:12px">· đang vận hành</span></h4><p>Rà soát và chấm điểm tờ trình theo tiêu chí nghiệp vụ trước khi lãnh đạo phê duyệt.</p></div>
-      <div class="o rv"><h4>Nền tảng quản lý AI Agent tập trung</h4><p>Vận hành 7 AI Agent nội bộ.</p></div>
-      <div class="o rv"><h4>Nghiên cứu AI Live Avatar</h4><p>Đánh giá, so sánh các nền tảng và lập báo cáo đề xuất cho Ban Lãnh đạo.</p></div>
+    <div class="h3s rv">Dự án tham gia điều phối</div>
+    <div class="trio">
+      <article class="proj rv">
+        <h3>Nền tảng bán hàng bất động sản</h3>
+        <h4 class="fh">Sản phẩm gồm</h4>
+        <ul class="fl"><li>CRM web.</li><li>App bán hàng.</li><li>Bộ công cụ bán hàng số (eSaleKit).</li></ul>
+        <h4 class="fh">Vai trò</h4>
+        <ul class="fl"><li>Phân tích nghiệp vụ, rà soát chức năng.</li><li>Điều phối Dev và QC.</li></ul>
+      </article>
+      <article class="proj rv">
+        <h3>Hệ thống thương mại điện tử UAV</h3>
+        <h4 class="fh">Sản phẩm gồm</h4>
+        <ul class="fl"><li>Website bán hàng.</li><li>Trang quản trị.</li><li>Bộ công cụ bán hàng số (eSaleKit).</li></ul>
+        <h4 class="fh">Vai trò</h4>
+        <ul class="fl"><li>Điều phối demo, UAT và nghiệm thu.</li></ul>
+      </article>
+      <article class="proj rv">
+        <h3>AI lập biên bản họp</h3>
+        <h4 class="fh">Tính năng</h4>
+        <ul class="fl"><li>Ghi âm thành văn bản (STT).</li><li>Tự trích xuất công việc từ cuộc họp.</li></ul>
+        <h4 class="fh">Vai trò</h4>
+        <ul class="fl"><li>Điều phối cải tiến theo phản hồi của người dùng.</li></ul>
+      </article>
     </div>
   </div>
 </section>
@@ -372,7 +478,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
       <div class="sk rv"><h4>Trình bày &amp; giao tiếp</h4><div class="chips"><span>Thuyết trình, trình bày giải pháp</span><span>Giao tiếp với nhân viên, người dùng, lãnh đạo</span><span>Viết báo cáo, đề xuất</span><span>Viết tài liệu hướng dẫn sử dụng</span></div></div>
       <div class="sk rv"><h4>Phối hợp &amp; làm việc nhóm</h4><div class="chips"><span>Phối hợp liên phòng ban</span><span>Làm việc với Pháp chế, An toàn thông tin</span><span>Làm việc với nhà cung cấp</span><span>Tiếp nhận và xử lý phản hồi</span></div></div>
       <div class="sk rv"><h4>Lãnh đạo &amp; quản lý</h4><div class="chips"><span>Lãnh đạo, quản lý đội nhóm 16 người</span><span>Phân công và theo dõi tiến độ</span><span>Quản lý chi phí, nguồn lực</span><span>Quản lý thời gian hiệu quả</span></div></div>
-      <div class="sk rv"><h4>Tác phong làm việc</h4><div class="chips"><span>Tỉ mỉ, cẩn thận</span><span>Nắm nhanh quy trình của công ty</span><span>Tin học văn phòng: Word, Excel, PowerPoint</span></div></div>
+      <div class="sk rv"><h4>Tác phong làm việc</h4><div class="chips"><span>Tỉ mỉ, cẩn thận</span><span>Chủ động trong công việc</span><span>Có tinh thần trách nhiệm</span><span>Cầu tiến, học hỏi nhanh</span><span>Nắm nhanh quy trình của công ty</span><span>Tin học văn phòng: Word, Excel, PowerPoint</span><span>Mong muốn đóng góp và đồng hành cùng sự phát triển của đơn vị</span></div></div>
     </div>
   </div>
 </section>
@@ -384,6 +490,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
       <div>
         <h3>Trường Đại học Công nghệ Thông tin, ĐHQG TP.HCM</h3>
         <p>Cử nhân Khoa học Máy tính · Tốt nghiệp loại Giỏi · 10/2022 – 10/2025</p>
+        <span class="badge-edu">Tốt nghiệp sớm hơn tiến độ chương trình</span>
       </div>
       <div class="gpa"><b class="grad">8,32</b><span>GPA / 10,00</span></div>
     </div>
@@ -394,7 +501,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
   <div class="wrap">
     <div class="contact rv">
       <h2>Liên <span class="grad">hệ</span></h2>
-      <p>Rất vui được trao đổi về công việc, dự án AI hoặc cơ hội hợp tác.</p>
+      <p>Mong muốn được đóng góp và đồng hành cùng sự phát triển của đơn vị. Rất vui được trao đổi về công việc và các dự án AI.</p>
       <div class="cinfo">
         <a class="btn pri" href="mailto:antruong2477@gmail.com">✉ antruong2477@gmail.com</a>
         <a class="btn" href="tel:+84946523711">☎ 0946 523 711</a>
@@ -432,6 +539,18 @@ const tp=document.getElementById('typed');let w=0,c=0,del=false;
 // card spotlight
 document.querySelectorAll('.proj').forEach(p=>p.addEventListener('mousemove',e=>{
   const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+// tech marquee
+(function(){const t=['Python','FastAPI','NestJS','Next.js','React','Vue 3','PostgreSQL','Redis','Docker','LLM / RAG','Embeddings','OpenAI / Gemini','Computer Vision','OpenCV','PyTorch','TensorFlow','OCR','n8n','Power Automate','SharePoint'];
+const el=document.getElementById('mtrack');if(!el)return;const h=t.map(x=>'<span>'+x+'</span>').join('');el.innerHTML=h+h})();
+// profile card tilt
+(function(){const c=document.getElementById('pcard');if(!c||matchMedia('(hover:none)').matches)return;const w=c.parentElement;
+w.addEventListener('mousemove',e=>{const r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg)'});
+w.addEventListener('mouseleave',()=>c.style.transform='')})();
+// active nav link
+(function(){const ls=[...document.querySelectorAll('.links a')];const m=new Map(ls.map(a=>[a.getAttribute('href').slice(1),a]));
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){ls.forEach(a=>a.classList.remove('on'));const a=m.get(e.target.id);a&&a.classList.add('on')}}),{rootMargin:'-45% 0px -50% 0px'});
+m.forEach((a,id)=>{const s=document.getElementById(id);s&&o.observe(s)})})();
 </script>
 </body>
 </html>
