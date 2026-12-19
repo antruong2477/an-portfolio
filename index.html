@@ -8,11 +8,11 @@
 <meta property="og:title" content="Trương Huỳnh Thúy An — Project Leader &amp; AI Engineer">
 <meta property="og:description" content="LLM/RAG · Computer Vision · OCR · Full-stack · Điều phối dự án AI cho nhóm 16 người.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#faf6f0">
+<meta name="theme-color" content="#f2f8ff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5fd1'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#faf6f0; --bg2:#f3ece2; --card:rgba(255,255,255,.75); --line:rgba(60,40,20,.12);
@@ -216,11 +216,97 @@ footer{padding:36px 0 50px;text-align:center;color:var(--mut);font-size:13.5px;b
 .links a.on{color:var(--txt);font-weight:600}
 h2{position:relative}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.pwrap{max-width:380px;margin:20px auto 0}.fgrid,.trio{grid-template-columns:1fr}.fchip.c1{left:-8px}.fchip.c3{left:-8px}.fchip.c2{right:-8px}}
+
+/* ===== v3 colorful ===== */
+:root{--bg:#f2f8ff;--txt:#2b1d12;--mut:#6b5f55;--a:#1a5cff;--b:#00a3d9;--c:#8a5224;--d:#0fb5a0;--e:#d89a3c;--ar:26,92,255;
+--grad:linear-gradient(110deg,#1a5cff 0%,#00a3d9 38%,#0fb5a0 62%,#b8742e 100%);--line:rgba(30,70,140,.14)}
+body{font-size:17px;background:var(--bg)}
+body::before{background:radial-gradient(900px 520px at 90% -8%,rgba(26,92,255,.20),transparent 62%),radial-gradient(760px 520px at -5% 18%,rgba(0,163,217,.18),transparent 60%),radial-gradient(800px 600px at 55% 108%,rgba(184,116,46,.16),transparent 60%)}
+h1,h2,h3,.logo,.stat .n,.pcard h3{font-family:'Plus Jakarta Sans','Be Vietnam Pro',sans-serif}
+h1{font-size:clamp(40px,6.1vw,80px);letter-spacing:-.04em;line-height:1.05}
+h2{font-size:clamp(34px,5vw,60px)}
+.lead{font-size:19px;line-height:1.7}
+.grad{background-size:220% 100%;animation:gshift 9s ease-in-out infinite alternate}
+@keyframes gshift{to{background-position:100% 0}}
+.btn.pri{background:var(--grad);background-size:200% 100%;animation:gshift 6s ease-in-out infinite alternate;position:relative;overflow:hidden}
+.btn.pri::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.8s ease-in-out infinite}
+@keyframes shine{60%,100%{left:130%}}
+.eyebrow{font-size:14px;color:var(--b)}
+.eyebrow::after{background:var(--grad);height:2px;width:90px;opacity:1}
+section{padding:104px 0}
+#about{background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(222,239,255,.7))}
+#exp{background:linear-gradient(180deg,#fff8ee,#fdf1e1)}
+#projects{background:linear-gradient(180deg,#e9f4ff,#e2f6f8 60%,#eef7ff)}
+#skills{background:linear-gradient(180deg,#fdf4e8,#fbeedd)}
+#edu{background:#eaf4ff;padding:70px 0}
+#contact{background:linear-gradient(180deg,#eaf4ff,#dff3f7)}
+.pcard{border-radius:28px;border:1px solid var(--line);position:relative}
+.pcard::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:5px;border-radius:0 0 8px 8px;background:var(--grad)}
+.pf:nth-child(1){background:rgba(26,92,255,.09)}.pf:nth-child(2){background:rgba(0,163,217,.11)}.pf:nth-child(3){background:rgba(15,181,160,.12)}.pf:nth-child(4){background:rgba(184,116,46,.12)}
+.fchip{font-weight:700}
+.fchip.c1{color:#1a5cff;border-color:rgba(26,92,255,.35)}.fchip.c2{color:#0089b8;border-color:rgba(0,163,217,.4)}.fchip.c3{color:#0b9a89;border-color:rgba(15,181,160,.4)}.fchip.c4{color:#8a5224;border-color:rgba(184,116,46,.45)}
+.marq{background:linear-gradient(90deg,rgba(26,92,255,.08),rgba(0,163,217,.08),rgba(184,116,46,.10))}
+.mtrack span{font-size:15px;font-weight:500;color:#4b5a73}
+.mtrack span:nth-child(4n+1)::before{color:#1a5cff}.mtrack span:nth-child(4n+2)::before{color:#00a3d9}.mtrack span:nth-child(4n+3)::before{color:#0fb5a0}.mtrack span:nth-child(4n)::before{color:#b8742e}
+.pillar:nth-child(1) .ic{background:rgba(26,92,255,.14)}.pillar:nth-child(2) .ic{background:rgba(0,163,217,.16)}.pillar:nth-child(3) .ic{background:rgba(15,181,160,.16)}.pillar:nth-child(4) .ic{background:rgba(184,116,46,.18)}
+.pillar{background:rgba(255,255,255,.85)}
+.job{background:rgba(255,255,255,.9);border-left:5px solid var(--a)}
+.job:nth-child(2){border-left-color:var(--b)}.job:nth-child(3){border-left-color:var(--c)}
+.job::before{border-color:var(--a)}
+.job:nth-child(2)::before{border-color:var(--b)}.job:nth-child(3)::before{border-color:var(--c)}
+.tl::before{background:linear-gradient(var(--a),var(--b),var(--c))}
+.job li{font-size:16.5px}
+.date{color:var(--c);border-color:rgba(138,82,36,.4);background:rgba(216,154,60,.12);font-weight:500}
+.featured>.proj,.trio>.proj{--acc:#1a5cff}
+.featured>.proj:nth-child(4n+2),.trio>.proj:nth-child(3n+2){--acc:#00a3d9}
+.featured>.proj:nth-child(4n+3),.trio>.proj:nth-child(3n+3){--acc:#0fb5a0}
+.featured>.proj:nth-child(4n+4){--acc:#b8742e}
+.proj{background:rgba(255,255,255,.92);border-top:5px solid var(--acc)}
+.proj.hero-p{background:linear-gradient(135deg,#ffffff,#eaf3ff 55%,#e0f6f6);border:1px solid rgba(26,92,255,.25);border-top:1px solid rgba(26,92,255,.25)}
+.proj.hero-p::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--grad)}
+.proj h3{font-size:23px;font-family:'Plus Jakarta Sans',sans-serif}
+.proj p{font-size:16px}
+.proj h4.fh{color:var(--acc)}
+.fl li{font-size:15.5px}
+.fl li::before{background:color-mix(in srgb,var(--acc) 16%,white);color:var(--acc)}
+.stack span{background:color-mix(in srgb,var(--acc) 9%,white);border-color:color-mix(in srgb,var(--acc) 28%,white);color:#3f4c63}
+.fgrid{grid-template-columns:repeat(3,1fr);gap:16px}
+.ft{padding:20px 20px 18px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--fc,#1a5cff)}
+.ft:nth-child(5n+1){--fc:#1a5cff}.ft:nth-child(5n+2){--fc:#00a3d9}.ft:nth-child(5n+3){--fc:#0fb5a0}.ft:nth-child(5n+4){--fc:#b8742e}.ft:nth-child(5n+5){--fc:#d89a3c}
+.ft i{background:var(--fc);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.ft h5{font-size:16.5px;font-family:'Plus Jakarta Sans',sans-serif}
+.ft p{font-size:14.5px;color:#5d5248}
+.ft.ai{background:linear-gradient(135deg,#eef4ff,#e3f7f5);border:1.5px solid rgba(0,163,217,.5);border-top:4px solid var(--b);position:relative}
+.ft.ai i{background:var(--grad);animation:gshift 5s ease-in-out infinite alternate;background-size:200% 100%}
+.ft.ai::after{content:"✦";position:absolute;right:14px;top:12px;color:var(--b);font-size:16px;animation:float 4s ease-in-out infinite}
+.note{border-left-color:var(--b);background:rgba(0,163,217,.08);font-size:14.5px}
+.tag.lead{background:rgba(184,116,46,.14);color:#8a5224;border-color:rgba(184,116,46,.4)}
+.tag.dev{background:rgba(0,163,217,.13);color:#0079a3;border-color:rgba(0,163,217,.4)}
+.tag.live{background:rgba(15,181,160,.14);color:#0a8577;border-color:rgba(15,181,160,.45)}
+.sk{background:rgba(255,255,255,.9);border-top:4px solid var(--sc,#1a5cff)}
+.sk:nth-child(6n+1){--sc:#1a5cff}.sk:nth-child(6n+2){--sc:#00a3d9}.sk:nth-child(6n+3){--sc:#0fb5a0}.sk:nth-child(6n+4){--sc:#b8742e}.sk:nth-child(6n+5){--sc:#d89a3c}.sk:nth-child(6n){--sc:#5a8dff}
+.sk h4{color:var(--sc);font-size:13.5px}
+.chips span{font-size:14.5px;background:color-mix(in srgb,var(--sc,#1a5cff) 8%,white);border-color:color-mix(in srgb,var(--sc,#1a5cff) 26%,white)}
+.chips span:hover{background:color-mix(in srgb,var(--sc,#1a5cff) 20%,white);border-color:var(--sc,#1a5cff)}
+.h3s{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px}
+.edu{background:#fff;border-left:6px solid var(--b)}
+.contact{background:linear-gradient(135deg,#1a5cff,#00a3d9 55%,#0fb5a0);color:#fff;border:none;box-shadow:0 40px 80px -40px rgba(26,92,255,.7)}
+.contact h2,.contact p{color:#fff}.contact .grad{background:none;color:#ffe9c2;-webkit-text-fill-color:#ffe9c2;animation:none}
+.contact .btn{background:rgba(255,255,255,.18);color:#fff;border-color:rgba(255,255,255,.4)}
+.contact .btn.pri{background:#fff;color:#1a5cff;animation:none}
+.contact .btn.pri::after{display:none}
+nav{background:rgba(242,248,255,.8)}
+.logo i{background:var(--grad)}
+.dot{background:var(--d)}
+#totop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:20px;box-shadow:0 12px 30px -10px rgba(26,92,255,.7);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#totop.show{opacity:1;pointer-events:auto}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr}}
 @media print{body::before,body::after,nav,.progress{display:none}.rv{opacity:1;transform:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
 <div class="progress" id="bar"></div>
+<a href="#top" id="totop" aria-label="Lên đầu trang">↑</a>
 
 <nav>
   <div class="wrap">
@@ -255,7 +341,7 @@ h2{position:relative}
             <div class="pf"><b class="grad">16</b><span>nhân sự điều phối</span></div>
             <div class="pf"><b class="grad">30</b><span>dự án AI trong danh mục</span></div>
             <div class="pf"><b class="grad">12</b><span>sản phẩm đã go-live</span></div>
-            <div class="pf"><b class="grad">7</b><span>AI Agent nội bộ</span></div>
+            <div class="pf"><b class="grad">1 triệu+</b><span>hồ sơ – quy mô CRM Áo Trời</span></div>
           </div>
         </div>
         <span class="fchip c1">LLM · RAG</span><span class="fchip c2">Computer Vision</span><span class="fchip c3">OCR</span><span class="fchip c4">CRM · Full-stack</span>
@@ -337,14 +423,17 @@ h2{position:relative}
         <p>Làm trọn quy trình từ BRD/SOW, kiến trúc, lập trình full-stack đến kiểm thử và triển khai. Thiết kế để vận hành với quy mô từ 1 triệu hồ sơ khách hàng.</p>
         <h4 class="fh">Tính năng nổi bật</h4>
         <div class="fgrid">
-          <div class="ft"><i>01</i><h5>Phân quyền đến từng dòng dữ liệu</h5><p>Dùng Row-Level Security của PostgreSQL: mỗi người dùng chỉ thấy các hồ sơ được phép xem.</p></div>
-          <div class="ft"><i>02</i><h5>Chia sẻ hồ sơ 4 mức quyền</h5><p>Chủ hồ sơ chia sẻ cho đồng nghiệp theo từng mức quyền khác nhau.</p></div>
-          <div class="ft"><i>03</i><h5>Nhập file Excel lớn, xử lý trùng</h5><p>Nhập 100.000 dòng trong 6,8 giây, tự phát hiện và xử lý hồ sơ trùng lặp.</p></div>
-          <div class="ft"><i>04</i><h5>OCR danh thiếp</h5><p>Nhận dạng thông tin từ danh thiếp để đưa vào hồ sơ khách hàng.</p></div>
-          <div class="ft"><i>05</i><h5>Theo dõi tin tức khách hàng</h5><p>Tự theo dõi tin tức để phát hiện thay đổi chức danh của khách hàng.</p></div>
-          <div class="ft"><i>06</i><h5>Bảo mật &amp; tiện ích</h5><p>Đăng nhập 2 lớp, lịch âm/dương và dashboard tổng hợp.</p></div>
+          <div class="ft"><i>Quản lý</i><h5>Quản lý khách hàng &amp; lead toàn tập đoàn</h5><p>6 chế độ xem: khách hàng của tôi, lead của tôi, được chia sẻ với tôi, tôi đang chăm sóc, danh sách khách hàng và danh sách lead. Chuyển lead thành khách hàng chỉ một thao tác.</p></div>
+          <div class="ft"><i>Chống trùng</i><h5>Kiểm trùng thông minh</h5><p>Cảnh báo trùng số điện thoại, email ngay khi thêm mới. Khi nhập file, mỗi dòng trùng được chọn Bỏ qua, Bổ sung hoặc Tạo riêng; không lộ hồ sơ mà người dùng không có quyền xem.</p></div>
+          <div class="ft"><i>Chia sẻ</i><h5>Chia sẻ hồ sơ 4 mức quyền</h5><p>Chỉ xem, Chăm sóc, Chỉnh sửa, Toàn quyền; đặt thời hạn, thu hồi có hiệu lực ngay và chia sẻ hàng loạt theo bộ lọc, xử lý nền cho số lượng lớn.</p></div>
+          <div class="ft"><i>Chăm sóc</i><h5>Chăm sóc khách hàng</h5><p>Giao người chăm sóc chính (tự cấp quyền chăm sóc), ghi lịch sử chăm sóc cho từng hồ sơ, menu riêng "Tôi đang chăm sóc".</p></div>
+          <div class="ft"><i>Bàn giao</i><h5>Bàn giao hồ sơ sạch</h5><p>Chuyển người sở hữu là bàn giao hẳn: người nhận làm chủ, người giao và mọi người từng được chia sẻ mất quyền. Chống sửa đồng thời bằng kiểm soát phiên bản.</p></div>
+          <div class="ft"><i>Nhập dữ liệu</i><h5>Nhập file Excel/CSV lớn</h5><p>Nhập 100.000 dòng trong 6,8 giây, xử lý nền, kiểm trùng từng dòng, phân trang keyset cho danh sách rất lớn.</p></div>
+          <div class="ft ai"><i>AI</i><h5>OCR danh thiếp</h5><p>Nhận dạng thông tin trên danh thiếp để đưa nhanh vào hồ sơ khách hàng.</p></div>
+          <div class="ft ai"><i>AI</i><h5>Theo dõi biến động chức danh</h5><p>AI dò tin tức theo tên khách hàng hằng tuần, phát hiện thay đổi chức danh; người phụ trách duyệt, hệ thống không tự sửa.</p></div>
+          <div class="ft"><i>Bảo mật</i><h5>Bảo mật &amp; tiện ích</h5><p>Phân quyền 2 lớp (API và Row-Level Security), nhật ký thao tác, đăng nhập 2 lớp, lịch âm/dương, dashboard.</p></div>
         </div>
-        <div class="note">Hiệu năng và chất lượng: tải trang khoảng 12 ms, 92 bài kiểm thử tự động đều đạt.</div>
+        <div class="note">Hiệu năng và chất lượng: thiết kế cho 1 triệu hồ sơ, tải trang khoảng 12 ms, 92 bài kiểm thử tự động đều đạt.</div>
         <div class="stack"><span>PostgreSQL RLS</span><span>NestJS</span><span>Next.js</span><span>Redis/BullMQ</span><span>Docker</span></div>
       </article>
 
@@ -373,21 +462,21 @@ h2{position:relative}
           <li>Câu trả lời kèm trích dẫn nguồn đã được kiểm chứng.</li>
           <li>Hỏi đáp song ngữ Việt/Anh.</li>
           <li>Chống prompt injection và có audit log.</li>
-          <li>89 bài kiểm thử, không ghi nhận rò rỉ dữ liệu.</li>
         </ul>
         <div class="stack"><span>Python</span><span>FastAPI</span><span>Embeddings</span><span>SharePoint / Entra ID</span></div>
       </article>
 
       <article class="proj rv">
         <div class="tags"><span class="tag live">Đang vận hành</span></div>
-        <h3>Trợ lý AI cho trang tin nội bộ</h3>
-        <p>Trợ lý giúp nhân viên tìm, đọc và nghe tin nội bộ nhanh hơn.</p>
+        <h3>Trợ lý AI cho trang Landing Page</h3>
+        <p>Trợ lý AI tích hợp vào trang Landing Page để người đọc hỏi đáp, tóm tắt và nghe nội dung.</p>
         <h4 class="fh">Tính năng nổi bật</h4>
         <ul class="fl">
-          <li>Chatbot tìm kiếm lai BM25 + vector (RRF).</li>
-          <li>Trả lời dạng streaming.</li>
+          <li>Chatbot RAG tìm kiếm lai BM25 + vector (RRF).</li>
+          <li>Trả lời dạng streaming theo thời gian thực.</li>
           <li>Tóm tắt bài viết bằng AI.</li>
           <li>Đọc bài thành audio (TTS) với 2 chế độ.</li>
+          <li>Chống prompt injection.</li>
         </ul>
         <div class="stack"><span>Django</span><span>React</span><span>OpenAI</span><span>edge-tts</span><span>Docker</span><span>Nginx</span></div>
       </article>
@@ -540,6 +629,7 @@ const tp=document.getElementById('typed');let w=0,c=0,del=false;
 document.querySelectorAll('.proj').forEach(p=>p.addEventListener('mousemove',e=>{
   const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 
+(function(){const t=document.getElementById('totop');addEventListener('scroll',()=>t.classList.toggle('show',scrollY>700),{passive:true})})();
 // tech marquee
 (function(){const t=['Python','FastAPI','NestJS','Next.js','React','Vue 3','PostgreSQL','Redis','Docker','LLM / RAG','Embeddings','OpenAI / Gemini','Computer Vision','OpenCV','PyTorch','TensorFlow','OCR','n8n','Power Automate','SharePoint'];
 const el=document.getElementById('mtrack');if(!el)return;const h=t.map(x=>'<span>'+x+'</span>').join('');el.innerHTML=h+h})();
